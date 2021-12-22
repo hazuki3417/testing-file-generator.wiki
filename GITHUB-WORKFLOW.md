@@ -175,7 +175,10 @@ NOTE:
 ```
 
 ワークフロー:
- - 
+```
+ - none
+```
+
 TODO: 
 ```
  - none
@@ -235,10 +238,10 @@ NOTE:
 ```
 
 |ドキュメント|URI|物理ファイルパス|
-|---|---|---|---|
+|---|---|---|
 |Goカバレッジ|https://s3domain/coverage/go|docs/coverage/go/index.html|
 |jsカバレッジ|https://s3domain/coverage/js|-|
-|API仕様書|https://s3domain/coverage/api-reference|docs/openapi/rapidoc/index.html<br>docs/openapi/dist/openapi/openapi.yaml|
+|API仕様書|https://s3domain/api-reference|docs/openapi/rapidoc/index.html<br>docs/openapi/dist/openapi/openapi.yaml|
 
 
 ### イメージビルド
